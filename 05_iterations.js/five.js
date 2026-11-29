@@ -19,25 +19,24 @@
 // } )
 
 const mycoding = [
-    {
-        languageName: 'Java',
-        FileName: 'java'
-    },
-    {
-        languageName: 'JavaScript',
-        FileName: 'js'
-    },
-    {
-        languageName: 'Python',
-        FileName: 'py'
-    },
-    {
-        languageName: 'C++',
-        FileName: 'cpp'
-    },
-]
+  {
+    languageName: "Java",
+    FileName: "java",
+  },
+  {
+    languageName: "JavaScript",
+    FileName: "js",
+  },
+  {
+    languageName: "Python",
+    FileName: "py",
+  },
+  {
+    languageName: "C++",
+    FileName: "cpp",
+  },
+];
 
-mycoding.forEach((item)=>{
-    console.log(item.FileName);
-
-})
+mycoding.forEach((item) => {
+  console.log(item.FileName);
+});
